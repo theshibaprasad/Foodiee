@@ -156,19 +156,23 @@ export default function SignUp() {
         <div className="mb-4">
           <label className="block text-gray-700 font-medium mb-1">Role</label>
           <div className="flex gap-2">
-            {["user", "owner", "deliveryBoy"].map((r) => (
+            {Object.entries({
+              user: "User",
+              owner: "Shop",
+              deliveryBoy: "Delivery Boy",
+            }).map(([roleValue, roleName]) => (
               <button
-                key={r}
+                key={roleValue}
                 type="button"
-                onClick={() => setRole(r)}
+                onClick={() => setRole(roleValue)}
                 className="flex-1 border rounded-lg px-3 py-2 text-center font-medium transition-colors"
                 style={
-                  role === r
+                  role === roleValue
                     ? { backgroundColor: primaryColor, color: "white" }
                     : { borderColor, color: "#333" }
                 }
               >
-                {r}
+                {roleName}
               </button>
             ))}
           </div>
