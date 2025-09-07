@@ -60,7 +60,7 @@ const dispatch=useDispatch()
       >
         {/* Brand Heading */}
         <h1 className="text-3xl font-bold mb-2" style={{ color: primaryColor }}>
-          Vingo
+          Foodiee
         </h1>
         <p className="text-gray-600 mb-8">
           Welcome back! Please sign in to continue enjoying delicious food

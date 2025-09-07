@@ -77,7 +77,7 @@ function Nav() {
             )}
 
             {/* Logo */}
-            <h1 className="text-3xl font-bold mb-2 text-[#ff4d2d]">Vingo</h1>
+            <h1 className="text-3xl font-bold mb-2 text-[#ff4d2d]">Foodiee</h1>
 
             {/* Desktop Search Box */}
             {userData?.role === "user" && (
